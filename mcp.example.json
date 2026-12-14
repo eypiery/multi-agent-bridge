@@ -1,0 +1,13 @@
+{
+  "mcpServers": {
+    "multi-agent-bridge": {
+      "command": "node",
+      "args": ["/opt/multi-agent-bridge/server.mjs"],
+      "env": {
+        "BRIDGE_ROOT": "/work/demo",
+        "CODEX_BIN": "/usr/local/bin/codex",
+        "AGY_BIN": "/usr/local/bin/agy"
+      }
+    }
+  }
+}

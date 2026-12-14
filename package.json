@@ -1,0 +1,8 @@
+{
+  "name": "multi-agent-bridge",
+  "version": "0.1.0",
+  "private": true,
+  "license": "AGPL-3.0-only",
+  "engines": {"node": ">=22"},
+  "scripts": {"test": "node --test test.mjs", "start": "node server.mjs"}
+}

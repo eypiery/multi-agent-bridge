@@ -1,0 +1,6 @@
+.env*
+node_modules/
+*.log
+.mcp.json
+mcp.local.json
+.DS_Store
